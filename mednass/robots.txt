@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tb26bmf922-gif.github.io/mednass/sitemap.xml

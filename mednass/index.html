@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mednass Store Uz | Nafis ayollar kiyimlari</title>
+    <meta name="description" content="Mednass Store Uz — MEDNASS Store Global. Ayollar uchun nafis liboslar va mavsumiy kolleksiya. Sevimli obrazingizni kashf eting.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#171218">
+    <link rel="canonical" href="https://tb26bmf922-gif.github.io/mednass/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tb26bmf922-gif.github.io/mednass/">
+    <meta property="og:title" content="Mednass Store Uz | Nafis ayollar kiyimlari">
+    <meta property="og:description" content="Mednass Store Uz — MEDNASS Store Global. Nafis liboslar va ayollar uchun mavsumiy kolleksiya.">
+    <meta property="og:image" content="https://tb26bmf922-gif.github.io/mednass/assets/hero-atelier.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="coding.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        Autumn / Winter Atelier Edition &mdash; <span>Complimentary Fitting &amp; Express Courier</span> on orders over $250
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="site-header">
+        <nav aria-label="Primary Navigation">
+            <ul class="nav-links">
+                <li><a href="#dress-book">Dress Book</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#atelier">Atelier</a></li>
+            </ul>
+        </nav>
+
+        <a href="#top" class="brand-mark" aria-label="MEDNASS Store Home">
+            <span class="brand-mark__name">MEDNASS</span>
+            <span class="brand-mark__sub">Atelier &amp; Store</span>
+        </a>
+
+        <div class="nav-actions">
+            <button type="button" class="icon-pill" id="accountBtn">Kirish</button>
+            <a href="#dress-book" class="icon-pill">Open Book</a>
+            <button type="button" class="icon-pill" id="openBagBtn" aria-label="Open shopping bag">
+                Bag <span class="bag-count" id="bagCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero__content">
+                <span class="hero__eyebrow">AW / 26 Signature Wardrobe</span>
+                <h1 class="hero__title">
+                    Dressed in <em>Midnight</em> &amp; Architectural Silk.
+                </h1>
+                <p class="hero__desc">
+                    Welcome to the <strong>MEDNASS Store</strong>. Discover sculptural dresses, crisp tailoring, and limited-run pieces crafted to move with effortless presence. Turn the pages of our interactive Dress Book or shop the seasonal range below.
+                </p>
+
+                <div class="hero__cta-row">
+                    <a href="#dress-book" class="btn btn--primary" id="heroOpenBookBtn">
+                        Open Dress Book &rarr;
+                    </a>
+                    <a href="#collection" class="btn btn--ghost">
+                        Browse Range
+                    </a>
+                </div>
+
+                <div class="hero__metrics">
+                    <div>
+                        <div class="hero__metric-val">06</div>
+                        <div class="hero__metric-label">Book Chapters</div>
+                    </div>
+                    <div>
+                        <div class="hero__metric-val">100%</div>
+                        <div class="hero__metric-label">Noble Fibers</div>
+                    </div>
+                    <div>
+                        <div class="hero__metric-val">24h</div>
+                        <div class="hero__metric-label">Atelier Dispatch</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero__visual">
+                <img src="assets/hero-atelier.jpg" alt="Sculptural midnight-indigo silk evening dress displayed in the MEDNASS architectural atelier">
+                <div class="hero__tag">
+                    <strong>Look 00 &middot; Exhibition Plate</strong>
+                    Midnight Indigo Pleated Silk Gown
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee__track">
+                <span>Silk Georgette <i class="marquee__dot"></i> Virgin Wool Tailoring <i class="marquee__dot"></i> Hand-Pleated Draping <i class="marquee__dot"></i> Numbered Small Runs <i class="marquee__dot"></i> Interactive Dress Book <i class="marquee__dot"></i></span>
+                <span>Silk Georgette <i class="marquee__dot"></i> Virgin Wool Tailoring <i class="marquee__dot"></i> Hand-Pleated Draping <i class="marquee__dot"></i> Numbered Small Runs <i class="marquee__dot"></i> Interactive Dress Book <i class="marquee__dot"></i></span>
+            </div>
+        </div>
+
+        <!-- Interactive 3D Dress Book -->
+        <section class="dressbook-section" id="dress-book">
+            <div class="section-wrap">
+                <div class="section-head">
+                    <div>
+                        <div class="section-eyebrow">Interactive Lookbook &middot; Le Livre de Robes</div>
+                        <h2 class="section-title">The MEDNASS <em>Dress Book</em></h2>
+                    </div>
+                    <p class="section-subtitle">
+                        Flip through each numbered plate to examine fabric provenance, designer notes, and reserve any look directly into your bag.
+                    </p>
+                </div>
+
+                <div class="book-stage">
+                    <article class="book-spread" id="bookSpread" aria-live="polite">
+                        <!-- Left Page: Editorial Plate -->
+                        <div class="book-page book-page--left">
+                            <div class="book-plate">
+                                <img id="bookImage" src="assets/dress-cobalt.jpg" alt="Look 01">
+                                <span class="book-plate__badge" id="bookBadge">Plate 01 / 06</span>
+                            </div>
+                            <div class="book-meta-row">
+                                <span id="bookEdition">EDITION AW26-01</span>
+                                <span id="bookColorway">Colorway: Royal Cobalt</span>
+                            </div>
+                        </div>
+
+                        <!-- Right Page: Story & Acquisition -->
+                        <div class="book-page book-page--right">
+                            <div>
+                                <div class="book-chapter" id="bookChapter">Chapter I &middot; Sculptural Silk</div>
+                                <h3 class="book-garment-title" id="bookTitle">Cobalt Pleated Midi Dress</h3>
+                                <div class="book-garment-price" id="bookPrice">$380</div>
+                                <p class="book-garment-notes" id="bookNotes">
+                                    Cut on the bias from luminous mulberry silk with architectural waist pleats that catch light with every stride.
+                                </p>
+
+                                <div class="book-specs">
+                                    <div>
+                                        <div class="book-spec__label">Composition</div>
+                                        <div class="book-spec__value" id="bookFabric">100% Mulberry Silk</div>
+                                    </div>
+                                    <div>
+                                        <div class="book-spec__label">Silhouette</div>
+                                        <div class="book-spec__value" id="bookFit">Fluid A-Line Midi</div>
+                                    </div>
+                                </div>
+
+                                <div class="size-picker" id="bookSizePicker">
+                                    <span class="size-picker__label">Size</span>
+                                    <button type="button" class="size-chip" data-size="XS">XS</button>
+                                    <button type="button" class="size-chip is-active" data-size="S">S</button>
+                                    <button type="button" class="size-chip" data-size="M">M</button>
+                                    <button type="button" class="size-chip" data-size="L">L</button>
+                                </div>
+                            </div>
+
+                            <div class="book-actions">
+                                <button type="button" class="btn btn--dark" id="bookAddBtn">
+                                    Add Look to Bag
+                                </button>
+                                <button type="button" class="btn btn--ghost" style="color: var(--ink-dark); border-color: var(--border-light);" id="bookInspectBtn">
+                                    Full Details
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <div class="book-controls">
+                        <button type="button" class="book-nav-btn" id="prevPageBtn">&larr; Previous Page</button>
+                        <div class="book-chapters" id="bookDots" aria-label="Dress Book chapters"></div>
+                        <button type="button" class="book-nav-btn" id="nextPageBtn">Next Page &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curated Collection Grid -->
+        <section class="collection-section" id="collection">
+            <div class="section-wrap">
+                <div class="section-head">
+                    <div>
+                        <div class="section-eyebrow">Curated Range</div>
+                        <h2 class="section-title">Seasonal <em>Collection</em></h2>
+                    </div>
+
+                    <div class="filter-bar" role="tablist" aria-label="Filter garments by category">
+                        <button type="button" class="filter-pill is-active" data-filter="all">All Pieces</button>
+                        <button type="button" class="filter-pill" data-filter="dresses">Dresses</button>
+                        <button type="button" class="filter-pill" data-filter="tailoring">Tailoring</button>
+                        <button type="button" class="filter-pill" data-filter="outerwear">Outerwear</button>
+                        <button type="button" class="filter-pill" data-filter="evening">Evening</button>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="productGrid"></div>
+            </div>
+        </section>
+
+        <!-- Atelier Craftsmanship Pillars -->
+        <section class="pillars-section" id="atelier">
+            <div class="section-wrap">
+                <div class="section-head">
+                    <div>
+                        <div class="section-eyebrow">The MEDNASS Standard</div>
+                        <h2 class="section-title">Crafted for <em>Longevity</em></h2>
+                    </div>
+                    <p class="section-subtitle">
+                        Every garment in our store is produced in numbered batches with attention to drape, lining, and enduring tailoring.
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <div class="pillar-card__num">01 / SILHOUETTE</div>
+                        <h3 class="pillar-card__title">Architectural Draping</h3>
+                        <p class="pillar-card__text">
+                            Patterns are draped directly on the form before grading, giving each dress and blazer effortless movement without stiff structure.
+                        </p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-card__num">02 / TEXTILES</div>
+                        <h3 class="pillar-card__title">Noble Natural Fibers</h3>
+                        <p class="pillar-card__text">
+                            We source high-twist virgin wool, double-faced cashmere, and weighted mulberry silk that soften gracefully over years of wear.
+                        </p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-card__num">03 / SERVICE</div>
+                        <h3 class="pillar-card__title">Private Atelier Care</h3>
+                        <p class="pillar-card__text">
+                            Each piece arrives in a breathable cotton garment cover with complimentary hem adjustments at our flagship atelier.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h2 class="footer-title">Join the MEDNASS Private List</h2>
+                <p class="footer-desc">
+                    Receive early access when new Dress Book chapters open and invitations to seasonal trunk shows.
+                </p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <label for="newsletterEmail" class="sr-only">Email address</label>
+                    <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn--primary">Join</button>
+                </form>
+                <div class="newsletter-msg" id="newsletterMsg" aria-live="polite"></div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#top">Storefront</a></li>
+                    <li><a href="#dress-book">Interactive Dress Book</a></li>
+                    <li><a href="#collection">Seasonal Range</a></li>
+                    <li><a href="#atelier">Atelier Philosophy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Atelier Concierge</h4>
+                <ul>
+                    <li>Mon &ndash; Sat &middot; 10:00 &ndash; 20:00</li>
+                    <li>concierge@mednass.store</li>
+                    <li>Bespoke Sizing &amp; Appointments</li>
+                    <li>Worldwide Insured Courier</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>&copy; 2026 MEDNASS STORE. All rights reserved.</span>
+            <span>Edition AW / 26 &middot; Crafted with precision</span>
+        </div>
+    </footer>
+
+    <!-- Backdrop & Bag Drawer -->
+    <div class="drawer-backdrop" id="backdrop"></div>
+
+    <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping Bag" aria-hidden="true">
+        <div class="bag-drawer__head">
+            <h2 class="bag-drawer__title">Your Bag</h2>
+            <button type="button" class="close-btn" id="closeBagBtn" aria-label="Close bag">&times;</button>
+        </div>
+        <div class="bag-drawer__items" id="bagItems"></div>
+        <div class="bag-drawer__foot">
+            <div class="bag-subtotal">
+                <span>Subtotal</span>
+                <strong id="bagSubtotal">$0</strong>
+            </div>
+            <button type="button" class="btn btn--dark" style="width: 100%;" id="checkoutBtn">
+                Request Atelier Checkout
+            </button>
+        </div>
+    </aside>
+
+    <!-- Optional sign-in gate: browsing stays open; checkout requires sign-in. -->
+    <div class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+        <div class="welcome-card">
+            <span class="welcome-kicker">MEDNASS ATELIER</span>
+            <h2 id="welcomeTitle">O‘zingizga mos nafislikni <em>kashf eting</em></h2>
+            <p>To‘plamni bemalol tomosha qiling. Buyurtma berish uchun hisobingizga kiring.</p>
+            <button type="button" class="btn btn--primary" id="welcomeLoginBtn">Buyurtma uchun kirish</button>
+            <button type="button" class="welcome-browse" id="browseAsGuestBtn">Hozircha shunchaki ko‘raman</button>
+        </div>
+    </div>
+
+    <div class="auth-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle" aria-hidden="true">
+        <form class="auth-card" id="authForm">
+            <button type="button" class="close-btn auth-close" id="closeAuthBtn" aria-label="Yopish">&times;</button>
+            <span class="welcome-kicker">MEDNASS ATELIER</span>
+            <h2 id="authTitle">Buyurtma uchun <em>kiring</em></h2>
+            <p>Davom etish uchun elektron pochtangizni kiriting.</p>
+            <label for="authEmail">Elektron pochta</label>
+            <input id="authEmail" type="email" placeholder="siz@example.com" autocomplete="email" required>
+            <button type="submit" class="btn btn--primary">Davom etish</button>
+            <small>Bu namoyish do‘konida kirish shu brauzer seansi uchun saqlanadi.</small>
+        </form>
+    </div>
+
+    <!-- Piece Quick-View Modal -->
+    <div class="modal" id="quickModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal__card">
+            <button type="button" class="close-btn modal__close" id="closeModalBtn" aria-label="Close preview">&times;</button>
+            <div class="modal__img">
+                <img id="modalImage" src="assets/dress-cobalt.jpg" alt="">
+            </div>
+            <div class="modal__body">
+                <div class="book-chapter" id="modalCategory">Dresses</div>
+                <h3 class="book-garment-title" id="modalTitle">Cobalt Pleated Midi Dress</h3>
+                <div class="book-garment-price" id="modalPrice">$380</div>
+                <p class="book-garment-notes" id="modalNotes"></p>
+                <div class="book-specs">
+                    <div>
+                        <div class="book-spec__label">Composition</div>
+                        <div class="book-spec__value" id="modalFabric"></div>
+                    </div>
+                    <div>
+                        <div class="book-spec__label">Colorway</div>
+                        <div class="book-spec__value" id="modalColorway"></div>
+                    </div>
+                </div>
+                <div class="size-picker" id="modalSizePicker">
+                    <span class="size-picker__label">Size</span>
+                    <button type="button" class="size-chip" data-size="XS">XS</button>
+                    <button type="button" class="size-chip is-active" data-size="S">S</button>
+                    <button type="button" class="size-chip" data-size="M">M</button>
+                    <button type="button" class="size-chip" data-size="L">L</button>
+                </div>
+                <button type="button" class="btn btn--primary" id="modalAddBtn">Add Piece to Bag</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="coding.js"></script>
+</body>
+</html>
